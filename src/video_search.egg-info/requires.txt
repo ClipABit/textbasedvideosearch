@@ -1,0 +1,7 @@
+ffmpeg-python
+streamlit
+torch
+torchvision
+transformers
+pillow
+opencv-python
